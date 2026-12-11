@@ -1,0 +1,383 @@
+{
+  "test": {
+    "claude-sonnet_agent-preview": {
+      "n": 580,
+      "accuracy": 0.9172413793103448,
+      "accuracy_ci": [
+        0.8948275862068965,
+        0.9379310344827586
+      ],
+      "macro_f1": 0.9058346747507112,
+      "macro_f1_ci": [
+        0.8772717802530737,
+        0.9298168399599342
+      ],
+      "injury_f1": 0.9380804953560371,
+      "fatality_f1": 0.9607843137254902,
+      "exact_match": 0.8551724137931035,
+      "valid_json": 1.0,
+      "latency_s": 0.0,
+      "ref_minus_this_macro_f1": -0.020676261815906663,
+      "p_ref_not_better": 0.907,
+      "ref_minus_this_exact": 0.017182758620689655,
+      "p_ref_not_better_exact": 0.187,
+      "per_class_f1": {
+        "assault_on_public": 0.894,
+        "assault_on_worker": 0.975,
+        "derailment": 1.0,
+        "fire": 0.9,
+        "homicide": 0.889,
+        "non_rail_collision": 0.968,
+        "other": 0.8,
+        "rail_collision": 0.881,
+        "robbery_theft": 0.975,
+        "security_threat": 0.762,
+        "self_harm": 0.92
+      }
+    },
+    "majority": {
+      "n": 580,
+      "accuracy": 0.10344827586206896,
+      "accuracy_ci": [
+        0.07758620689655173,
+        0.12758620689655173
+      ],
+      "macro_f1": 0.017045454545454544,
+      "macro_f1_ci": [
+        0.01309090909090909,
+        0.02057269947178204
+      ],
+      "injury_f1": 0.6951631046119235,
+      "fatality_f1": 0.0,
+      "exact_match": 0.07758620689655173,
+      "valid_json": 1.0,
+      "latency_s": 0.0,
+      "ref_minus_this_macro_f1": 0.867211309219653,
+      "p_ref_not_better": 0.0,
+      "ref_minus_this_exact": 0.7954,
+      "p_ref_not_better_exact": 0.0,
+      "per_class_f1": {
+        "assault_on_public": 0.0,
+        "assault_on_worker": 0.0,
+        "derailment": 0.0,
+        "fire": 0.0,
+        "homicide": 0.0,
+        "non_rail_collision": 0.188,
+        "other": 0.0,
+        "rail_collision": 0.0,
+        "robbery_theft": 0.0,
+        "security_threat": 0.0,
+        "self_harm": 0.0
+      }
+    },
+    "qwen2.5-0.5b_fewshot11": {
+      "n": 580,
+      "accuracy": 0.3275862068965517,
+      "accuracy_ci": [
+        0.28793103448275864,
+        0.3689655172413793
+      ],
+      "macro_f1": 0.2504709979770887,
+      "macro_f1_ci": [
+        0.21906063495426956,
+        0.2806266001513502
+      ],
+      "injury_f1": 0.7104247104247104,
+      "fatality_f1": 0.3312883435582822,
+      "exact_match": 0.21724137931034482,
+      "valid_json": 0.9896551724137931,
+      "latency_s": 1.342257929259333,
+      "ref_minus_this_macro_f1": 0.6357072051883189,
+      "p_ref_not_better": 0.0,
+      "ref_minus_this_exact": 0.6551827586206896,
+      "p_ref_not_better_exact": 0.0,
+      "per_class_f1": {
+        "assault_on_public": 0.456,
+        "assault_on_worker": 0.154,
+        "derailment": 0.5,
+        "fire": 0.629,
+        "homicide": 0.0,
+        "non_rail_collision": 0.294,
+        "other": 0.03,
+        "rail_collision": 0.366,
+        "robbery_theft": 0.033,
+        "security_threat": 0.293,
+        "self_harm": 0.0
+      }
+    },
+    "qwen2.5-0.5b_lora": {
+      "n": 580,
+      "accuracy": 0.8896551724137931,
+      "accuracy_ci": [
+        0.8637931034482759,
+        0.9155172413793103
+      ],
+      "macro_f1": 0.8851358259516332,
+      "macro_f1_ci": [
+        0.8559745613372501,
+        0.9113541067993635
+      ],
+      "injury_f1": 0.9788617886178862,
+      "fatality_f1": 0.9532710280373832,
+      "exact_match": 0.8724137931034482,
+      "valid_json": 1.0,
+      "latency_s": 0.42442213214676955,
+      "per_class_f1": {
+        "assault_on_public": 0.896,
+        "assault_on_worker": 0.897,
+        "derailment": 0.952,
+        "fire": 0.93,
+        "homicide": 0.865,
+        "non_rail_collision": 0.958,
+        "other": 0.764,
+        "rail_collision": 0.8,
+        "robbery_theft": 0.932,
+        "security_threat": 0.84,
+        "self_harm": 0.903
+      }
+    },
+    "qwen2.5-0.5b_zeroshot": {
+      "n": 580,
+      "accuracy": 0.1879310344827586,
+      "accuracy_ci": [
+        0.15517241379310345,
+        0.21900862068965513
+      ],
+      "macro_f1": 0.15170662068408414,
+      "macro_f1_ci": [
+        0.11989289278711181,
+        0.1810446546214593
+      ],
+      "injury_f1": 0.826265389876881,
+      "fatality_f1": 0.0,
+      "exact_match": 0.11724137931034483,
+      "valid_json": 0.9896551724137931,
+      "latency_s": 0.980333778364905,
+      "ref_minus_this_macro_f1": 0.7347137579969446,
+      "p_ref_not_better": 0.0,
+      "ref_minus_this_exact": 0.7556293103448277,
+      "p_ref_not_better_exact": 0.0,
+      "per_class_f1": {
+        "assault_on_public": 0.372,
+        "assault_on_worker": 0.033,
+        "derailment": 0.033,
+        "fire": 0.212,
+        "homicide": 0.0,
+        "non_rail_collision": 0.175,
+        "other": 0.0,
+        "rail_collision": 0.233,
+        "robbery_theft": 0.274,
+        "security_threat": 0.216,
+        "self_harm": 0.121
+      }
+    },
+    "qwen2.5-1.5b_zeroshot": {
+      "n": 580,
+      "accuracy": 0.4982758620689655,
+      "accuracy_ci": [
+        0.45689655172413796,
+        0.5413793103448276
+      ],
+      "macro_f1": 0.418079535259597,
+      "macro_f1_ci": [
+        0.37949546034231507,
+        0.45329675244179446
+      ],
+      "injury_f1": 0.8015564202334631,
+      "fatality_f1": 0.27102803738317754,
+      "exact_match": 0.31724137931034485,
+      "valid_json": 0.9982758620689656,
+      "latency_s": 1.2092542742860728,
+      "ref_minus_this_macro_f1": 0.46778630776343844,
+      "p_ref_not_better": 0.0,
+      "ref_minus_this_exact": 0.5545379310344828,
+      "p_ref_not_better_exact": 0.0,
+      "per_class_f1": {
+        "assault_on_public": 0.407,
+        "assault_on_worker": 0.5,
+        "derailment": 0.686,
+        "fire": 0.891,
+        "homicide": 0.087,
+        "non_rail_collision": 0.679,
+        "other": 0.057,
+        "rail_collision": 0.239,
+        "robbery_theft": 0.324,
+        "security_threat": 0.611,
+        "self_harm": 0.118
+      }
+    },
+    "tfidf_logreg": {
+      "n": 580,
+      "accuracy": 0.8672413793103448,
+      "accuracy_ci": [
+        0.8396120689655172,
+        0.8931034482758621
+      ],
+      "macro_f1": 0.8542147698818674,
+      "macro_f1_ci": [
+        0.8189794160880867,
+        0.8830964627293134
+      ],
+      "injury_f1": 0.9419354838709677,
+      "fatality_f1": 0.819047619047619,
+      "exact_match": 0.8086206896551724,
+      "valid_json": 1.0,
+      "latency_s": 0.00012826261849238955,
+      "ref_minus_this_macro_f1": 0.030837185399652956,
+      "p_ref_not_better": 0.053,
+      "ref_minus_this_exact": 0.06292586206896551,
+      "p_ref_not_better_exact": 0.0,
+      "per_class_f1": {
+        "assault_on_public": 0.813,
+        "assault_on_worker": 0.857,
+        "derailment": 0.96,
+        "fire": 0.922,
+        "homicide": 0.706,
+        "non_rail_collision": 0.891,
+        "other": 0.796,
+        "rail_collision": 0.844,
+        "robbery_theft": 0.889,
+        "security_threat": 0.833,
+        "self_harm": 0.885
+      }
+    }
+  },
+  "test_natural": {
+    "majority": {
+      "n": 300,
+      "accuracy": 0.6633333333333333,
+      "accuracy_ci": [
+        0.6066666666666667,
+        0.7133333333333334
+      ],
+      "macro_f1": 0.07250865367097832,
+      "macro_f1_ci": [
+        0.06865333836288193,
+        0.07569862044570216
+      ],
+      "injury_f1": 0.8304093567251462,
+      "fatality_f1": 0.0,
+      "exact_match": 0.4666666666666667,
+      "valid_json": 1.0,
+      "latency_s": 0.0,
+      "ref_minus_this_macro_f1": 0.46657121579674876,
+      "p_ref_not_better": 0.0,
+      "ref_minus_this_exact": 0.41494,
+      "p_ref_not_better_exact": 0.0,
+      "per_class_f1": {
+        "assault_on_public": 0.0,
+        "assault_on_worker": 0.0,
+        "derailment": 0.0,
+        "fire": 0.0,
+        "homicide": 0.0,
+        "non_rail_collision": 0.798,
+        "other": 0.0,
+        "rail_collision": 0.0,
+        "robbery_theft": 0.0,
+        "security_threat": 0.0,
+        "self_harm": 0.0
+      }
+    },
+    "qwen2.5-0.5b_lora": {
+      "n": 300,
+      "accuracy": 0.9066666666666666,
+      "accuracy_ci": [
+        0.8733333333333333,
+        0.94
+      ],
+      "macro_f1": 0.5609776693205589,
+      "macro_f1_ci": [
+        0.4439006244209968,
+        0.634269490905319
+      ],
+      "injury_f1": 0.9811320754716981,
+      "fatality_f1": 0.8888888888888888,
+      "exact_match": 0.88,
+      "valid_json": 1.0,
+      "latency_s": 0.43783715009689333,
+      "per_class_f1": {
+        "assault_on_public": 0.917,
+        "assault_on_worker": 0.968,
+        "derailment": 0.5,
+        "fire": 0.0,
+        "homicide": 0.0,
+        "non_rail_collision": 0.961,
+        "other": 0.72,
+        "rail_collision": 0.716,
+        "robbery_theft": 0.889,
+        "security_threat": 0.0,
+        "self_harm": 0.5
+      }
+    },
+    "qwen2.5-0.5b_zeroshot": {
+      "n": 300,
+      "accuracy": 0.35333333333333333,
+      "accuracy_ci": [
+        0.3,
+        0.41
+      ],
+      "macro_f1": 0.15609494804384033,
+      "macro_f1_ci": [
+        0.09002225448243865,
+        0.1968377978667866
+      ],
+      "injury_f1": 0.8865096359743041,
+      "fatality_f1": 0.0,
+      "exact_match": 0.21666666666666667,
+      "valid_json": 1.0,
+      "latency_s": 0.46859447956085204,
+      "ref_minus_this_macro_f1": 0.3902748407237814,
+      "p_ref_not_better": 0.0,
+      "ref_minus_this_exact": 0.6644066666666666,
+      "p_ref_not_better_exact": 0.0,
+      "per_class_f1": {
+        "assault_on_public": 0.34,
+        "assault_on_worker": 0.125,
+        "derailment": 0.0,
+        "fire": 0.0,
+        "homicide": 0.0,
+        "non_rail_collision": 0.443,
+        "other": 0.0,
+        "rail_collision": 0.237,
+        "robbery_theft": 0.571,
+        "security_threat": 0.0,
+        "self_harm": 0.0
+      }
+    },
+    "tfidf_logreg": {
+      "n": 300,
+      "accuracy": 0.92,
+      "accuracy_ci": [
+        0.8866666666666667,
+        0.9466666666666667
+      ],
+      "macro_f1": 0.5508975491022855,
+      "macro_f1_ci": [
+        0.4299957902672862,
+        0.624978896932849
+      ],
+      "injury_f1": 0.9496402877697842,
+      "fatality_f1": 0.6666666666666666,
+      "exact_match": 0.8566666666666667,
+      "valid_json": 1.0,
+      "latency_s": 0.00012008825937906901,
+      "ref_minus_this_macro_f1": 0.013461573409754981,
+      "p_ref_not_better": 0.346,
+      "ref_minus_this_exact": 0.024489999999999994,
+      "p_ref_not_better_exact": 0.178,
+      "per_class_f1": {
+        "assault_on_public": 0.882,
+        "assault_on_worker": 0.788,
+        "derailment": 0.667,
+        "fire": 0.0,
+        "homicide": 0.0,
+        "non_rail_collision": 0.974,
+        "other": 0.667,
+        "rail_collision": 0.848,
+        "robbery_theft": 0.833,
+        "security_threat": 0.0,
+        "self_harm": 0.4
+      }
+    }
+  }
+}

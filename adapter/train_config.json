@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "out": "runs/qwen2.5-0.5b-lora",
+  "epochs": 1.0,
+  "lr": 0.0002,
+  "bs": 8,
+  "micro_bs": 4,
+  "r": 16,
+  "alpha": 32,
+  "max_len": 512,
+  "seed": 42,
+  "wandb": false,
+  "steps": 355,
+  "train_examples": 2833,
+  "wall_clock_s": 7369.4
+}

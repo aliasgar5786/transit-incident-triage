@@ -1,0 +1,9 @@
+torch>=2.4
+transformers>=4.46
+peft>=0.13
+scikit-learn>=1.5
+pandas>=2.2
+numpy
+matplotlib
+anthropic  # optional: frontier-model baseline
+wandb      # optional: experiment tracking (--wandb)

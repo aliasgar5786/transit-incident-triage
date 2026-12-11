@@ -1,0 +1,85 @@
+{
+  "labels": [
+    "assault_on_public",
+    "assault_on_worker",
+    "derailment",
+    "fire",
+    "homicide",
+    "non_rail_collision",
+    "other",
+    "rail_collision",
+    "robbery_theft",
+    "security_threat",
+    "self_harm"
+  ],
+  "source": "NTD Major Safety & Security Events (9ivb-8ae9)",
+  "train": {
+    "n": 2833,
+    "by_category": {
+      "self_harm": 300,
+      "assault_on_public": 300,
+      "rail_collision": 300,
+      "assault_on_worker": 300,
+      "other": 300,
+      "robbery_theft": 300,
+      "non_rail_collision": 300,
+      "derailment": 300,
+      "fire": 226,
+      "security_threat": 113,
+      "homicide": 94
+    },
+    "injury_rate": 0.516,
+    "fatality_rate": 0.108
+  },
+  "val": {
+    "n": 266,
+    "by_category": {
+      "rail_collision": 25,
+      "non_rail_collision": 25,
+      "robbery_theft": 25,
+      "assault_on_worker": 25,
+      "self_harm": 25,
+      "other": 25,
+      "fire": 25,
+      "derailment": 25,
+      "assault_on_public": 25,
+      "security_threat": 23,
+      "homicide": 18
+    },
+    "injury_rate": 0.485,
+    "fatality_rate": 0.143
+  },
+  "test": {
+    "n": 580,
+    "by_category": {
+      "self_harm": 60,
+      "non_rail_collision": 60,
+      "assault_on_worker": 60,
+      "derailment": 60,
+      "robbery_theft": 60,
+      "rail_collision": 60,
+      "assault_on_public": 60,
+      "other": 60,
+      "fire": 55,
+      "security_threat": 25,
+      "homicide": 20
+    },
+    "injury_rate": 0.533,
+    "fatality_rate": 0.091
+  },
+  "test_natural": {
+    "n": 300,
+    "by_category": {
+      "non_rail_collision": 199,
+      "assault_on_public": 37,
+      "rail_collision": 33,
+      "assault_on_worker": 15,
+      "other": 9,
+      "robbery_theft": 5,
+      "derailment": 1,
+      "self_harm": 1
+    },
+    "injury_rate": 0.71,
+    "fatality_rate": 0.013
+  }
+}
