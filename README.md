@@ -1,5 +1,12 @@
 # TransitTriage: fine-tuning a 0.5B open-source LLM to triage real transit safety incidents
 
+## Results in plain English
+
+- **Headline:** the fine-tuned small model gets **88.5%** (macro-F1) on 2026 transit safety incidents it never saw, up from **15%** before fine-tuning.
+- **What it means:** a free, 0.5-billion-parameter model running on a laptop CPU can read an incident write-up and fill in the category, injury and fatality fields about as well as a frontier model, in about 0.4 seconds per report.
+- **Compared with:** a standard keyword model (TF-IDF) got the whole record right 80.9% of the time; the fine-tuned model 87.2% (a real difference, p < 0.001). A frontier-model reference got 85.5%.
+- **Caveat:** on the category field alone, the gain over the keyword model is borderline (p = 0.053), and the README says so.
+
 > **TL;DR** I fine-tuned **Qwen2.5-0.5B-Instruct** with **LoRA** (8.8M trainable params, CPU-only, 2 h 3 min) to turn free-text transit incident reports into structured triage JSON. On **2026 incidents the model never saw**, it goes from **0.15 → 0.885 macro-F1** over the base model, gets the full record right more often than a strong TF-IDF baseline (0.872 vs 0.809 exact match, p < 0.001), and matches a frontier-model reference (0.855 exact match) while running locally in ~0.4 s per report on a 4-core CPU.
 
 ![results by system](results/figures/macro_f1.png)
